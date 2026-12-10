@@ -1,6 +1,7 @@
 # TREE(3) FILE SYSTEM
 
 ## Authors
+- My Role: I designed and built the web frontend (3D Earth intro, animated tree visualization) and connected it to the B+ and splay tree data.
 
 - Peter Batarseh
 - Muhammad Abdullah Abid
